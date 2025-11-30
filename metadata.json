@@ -1,0 +1,5 @@
+{
+  "name": "Dự án dinh dưỡng của trường THCS Nghĩa Tân - Hà Nội",
+  "description": "Ứng dụng tra cứu dinh dưỡng, sức khỏe học đường dành cho học sinh THCS Nghĩa Tân (11-15 tuổi). Bao gồm tra cứu bệnh lý, tính BMI, nhắc nhở uống nước và kiến thức dinh dưỡng.",
+  "requestFramePermissions": []
+}
